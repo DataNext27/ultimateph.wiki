@@ -34,3 +34,6 @@ If you want to remove all default player models, on the first line (before the f
 Or you can remove them one by one using
 
     removeModel("name")
+
+## Examples
+![image](https://github.com/user-attachments/assets/0bf77515-1654-41f5-83d3-2f35a6994d5d)
