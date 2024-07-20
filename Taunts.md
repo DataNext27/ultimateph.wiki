@@ -35,12 +35,3 @@ Then you will need to replace these values:
 ## Examples
 
 ![image](https://github.com/user-attachments/assets/a7b973a6-eb6e-4fb3-95cc-01908e73c7fa)
-
-
-## Troubleshooting (Will be moved)
-
-### The taunts doesn't make sound and all is configurated correctly
-This problem can came from multiple reason and actually, I personnaly don't know why.  
-But you can try : 
-  * convert your sound file to another format
-  * change the number of bits of the file
