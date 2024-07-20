@@ -1,5 +1,7 @@
 ## Commands
 
+No troubleshooting for now (since no one reported a bug/error)
+
 ## Taunts
 
 ### The taunts doesn't make sound and all is configurated correctly
