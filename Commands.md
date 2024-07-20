@@ -3,13 +3,8 @@ This page will help you with configurations commands
 > Boolean commands are commands whose value is 0 or 1.
 > Value commands are commands for which you choose the value.
 
-## Command list
-* `ph_voice_hearotherteam`: Boolean, default:0  
- Hear the voices of opposing teams
-* `ph_voice_heardead` : Boolean, default:1  
-Hear the voices of dead players and spectators
-* `ph_dead_canroam` : Boolean, default:0  
-Use the roam spectate mode
+# Command list
+## Time related
 * `ph_roundlimit` : Value, default:10  
 Number of rounds before mapvote
 * `ph_roundtime` : Value, default:0  
@@ -20,12 +15,24 @@ Number of seconds to wait for players on map start before starting round
 Time before next round after end of the round
 * `ph_map_time_limit` : Value, default:-1  
 Minutes before declaring the next round to be the last round (-1 to disable)
+* `ph_endround`  
+Force the end of the round
+
+## Team related
+* `ph_auto_team_balance` : Boolean, default:1  
+Automatically balance teams
+* `ph_nb_hunter` : Value, default:2  
+The maximum amount of hunter (only works if auto team balance is disabled)
+
+## Hunters related
 * `ph_hunter_dmgpenalty` : Value, default:3  
 Amount of damage a hunter should take for shooting an incorrect prop
 * `ph_hunter_smggrenades` : Value, default:1  
 Amount of SMG grenades hunters should spawn with
 * `ph_hunter_deaf_onhiding` : Boolean, default:1  
 If hunters can hear while props are hiding (during black screen)
+
+## Props related
 * `ph_props_onwinstayprops` : Boolean, default:0  
 If the props win, they stay on the props team
 * `ph_props_small_size` : Value, default:200  
@@ -36,10 +43,16 @@ Jump power bonus for when props are disguised
 The camera distance multiplier for props when disguised
 * `ph_props_silent_footsteps` : Boolean, default:0  
 Disable emit footsteps sounds emitted by props while moving
-* `ph_auto_team_balance` : Boolean, default:1  
-Automatically balance teams
-* `ph_nb_hunter` : Value, default:2  
-The maximum amount of hunter (only works if auto team balance is disabled)
+
+## Spectators related
+* `ph_voice_hearotherteam`: Boolean, default:0  
+ Hear the voices of opposing teams
+* `ph_voice_heardead` : Boolean, default:1  
+Hear the voices of dead players and spectators
+* `ph_dead_canroam` : Boolean, default:0  
+Use the roam spectate mode
+
+## Taunt related
 * `ph_taunt_menu_phrase` : Value, default:"make annoying fart sounds"  
 Phrase shown at the top of the taunt menu
 * `ph_auto_taunt` : Boolean, default:0  
