@@ -14,7 +14,7 @@ To do so, go to `garrysmod/lua/`, create a folder called `ultimateph` and inside
 > You should end up with something like `garrysmod/lua/ultimateph/models/`  
 
 Inside the models folder, create a file called wathever you want but which ends with .lua (for example some_models.lua).  
-Open that lua file with you favorite code editor (like VS Code, Notepad++, ...)  
+Open that lua file with you favorite code editor _(like VS Code, Notepad++, ...)_  
 Copy and paste the code below in the lua file  
 
     addModel("name", "sex", "team")
