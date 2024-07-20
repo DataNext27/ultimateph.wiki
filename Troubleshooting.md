@@ -15,3 +15,9 @@ If it still doesn't work you can try things a bit more complicated :
   * try any other idea you have
 
 ## Models
+
+### The game freeze/soft lock
+> Happen when you respawn
+
+This problem may be due to missing model reference.  
+You need at least one player model for each team, else if a team doesn't have a model, the game don't understand what is happening and freeze or crash
