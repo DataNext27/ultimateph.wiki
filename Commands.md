@@ -1,6 +1,6 @@
 This page will help you with configurations commands
 
-> Boolean commands are commands whose value is 0 or 1.
+> Boolean commands are commands whose value is 0 or 1.  
 > Value commands are commands for which you choose the value.
 
 # Command list
