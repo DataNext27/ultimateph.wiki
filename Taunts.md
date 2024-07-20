@@ -1,5 +1,5 @@
 This page will help you to setup custom taunts on your server
-
+> Old explaination [here](https://raw.githubusercontent.com/datanext27/ultimateph/master/gamemodes/ultimateph/gamemode/taunts/how-to-add-new-taunts.txt)
 ## Sound files
 To start, we will need audio/sounds files.  
 > Sound file are in .wav and .mp3 format. Other format haven't been tested.  
