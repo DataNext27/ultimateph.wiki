@@ -1,5 +1,5 @@
 * [Home](https://github.com/DataNext27/ultimateph/wiki)
 * Configurations
-  * Commands
-  * Taunts
-  * Models
+  * [Commands](https://github.com/DataNext27/ultimateph/wiki/Commands)
+  * [Taunts](https://github.com/DataNext27/ultimateph/wiki/Taunts)
+  * [Models](https://github.com/DataNext27/ultimateph/wiki/Models)
