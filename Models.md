@@ -10,7 +10,7 @@ Once installed, go in sandbox, in the player model selection menu, place your mo
 
 ## Configurating models
 Now we will add a model and configure it.  
-To do so, go to `garrysmod/lua/`, create a folder called `ultimateph` and inside this new folder, create another folder called `models`.
+To do so, go to `garrysmod/lua/` on your server, create a folder called `ultimateph` and inside this new folder, create another folder called `models`.
 > You should end up with something like `garrysmod/lua/ultimateph/models/`  
 
 Inside the models folder, create a file called wathever you want but which ends with .lua (for example some_models.lua).  
