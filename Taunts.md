@@ -6,7 +6,7 @@ To start, we will need audio/sounds files.
 > Sound file are in .wav and .mp3 format. Other format haven't been tested.  
 > Prefer .wav files to mp3 files for best compatibilty. (mp3 also works)  
   
-Then, you will have to place your sound files in `garrysmod/sound/ultimateph/` (if the folders don't exist, create them)
+Then, you will have to place your sound files on your server in `garrysmod/sound/ultimateph/` (if the folders don't exist, create them)
 
 ## Configurating taunts
 After you have installed your sound files, you will need to create and configure the taunt.  
