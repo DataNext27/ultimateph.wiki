@@ -10,7 +10,9 @@ Number of rounds before mapvote
 * `ph_roundtime` : Value, default:0  
 Time limit before ending the round (0 for automatic time)
 * `ph_mapstartwait` : Value, default:30  
-Number of seconds to wait for players on map start before starting round
+Number of seconds to wait for players on map start before starting round  
+* `ph_hidingtime` : Value, default:30  
+Number of seconds before hunters are released
 * `ph_postroundtime` : Value, default:15  
 Time before next round after end of the round
 * `ph_map_time_limit` : Value, default:-1  
@@ -31,6 +33,9 @@ Amount of damage a hunter should take for shooting an incorrect prop
 Amount of SMG grenades hunters should spawn with
 * `ph_hunter_deaf_onhiding` : Boolean, default:1  
 If hunters can hear while props are hiding (during black screen)
+* `ph_hunter_aim_laser` : Value, default:0  
+Set the teams that can see where hunters aims at  
+(0 for none, 1 for spectators only, 2 for props & spectators)
 
 ## Props related
 * `ph_props_onwinstayprops` : Boolean, default:0  
