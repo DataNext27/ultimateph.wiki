@@ -21,6 +21,8 @@ Minutes before declaring the next round to be the last round (-1 to disable)
 Force the end of the round
 
 ## Team related
+* `ph_voice_hearotherteam`: Boolean, default:0  
+ Hear the voices of opposing teams
 * `ph_auto_team_balance` : Boolean, default:1  
 Automatically balance teams
 * `ph_nb_hunter` : Value, default:2  
@@ -50,8 +52,6 @@ The camera distance multiplier for props when disguised
 Disable emit footsteps sounds emitted by props while moving
 
 ## Spectators related
-* `ph_voice_hearotherteam`: Boolean, default:0  
- Hear the voices of opposing teams
 * `ph_voice_heardead` : Boolean, default:1  
 Hear the voices of dead players and spectators
 * `ph_dead_canroam` : Boolean, default:0  
