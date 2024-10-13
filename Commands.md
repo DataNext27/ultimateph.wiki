@@ -50,6 +50,10 @@ Jump power bonus for when props are disguised
 The camera distance multiplier for props when disguised
 * `ph_props_silent_footsteps` : Boolean, default:0  
 Disable emit footsteps sounds emitted by props while moving
+* `ph_props_tpose` : Boolean, default:0  
+Make props use T pose
+* `ph_props_undisguised_thirdperson`: Boolean, default:0  
+Make props be in thirdperson when undisguised
 
 ## Spectators related
 * `ph_voice_heardead` : Boolean, default:1  
