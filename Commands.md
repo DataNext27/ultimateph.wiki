@@ -22,11 +22,24 @@ Force the end of the round
 
 ## Team related
 * `ph_voice_hearotherteam`: Boolean, default:0  
- Hear the voices of opposing teams
+Hear the voices of opposing teams
 * `ph_auto_team_balance` : Boolean, default:1  
 Automatically balance teams
 * `ph_nb_hunter` : Value, default:2  
 The maximum amount of hunter (only works if auto team balance is disabled)
+
+## Players related
+* `ph_walk_speed`: Value, default:250  
+The player default speed
+* `ph_run_speed` : Value, default:50  
+The player speed when running  
+(By default lower than walking speed to walk even more slowly, and when speed below 80, player doesn't emit footsteps)
+* `ph_jump_power` : Value, default:200  
+The player jump power
+* `ph_falldmg_mult` : Value, default:50  
+The fall damage multiplier
+* `ph_falldmg_nonlethal` : Boolean, default:0  
+Make fall damage non lethal
 
 ## Hunters related
 * `ph_hunter_dmgpenalty` : Value, default:3  
@@ -46,8 +59,12 @@ If the props win, they stay on the props team
 Size that speed penalty for small size starts to apply (0 to disable)
 * `ph_props_jumppower` : Value, default:1.2  
 Jump power bonus for when props are disguised
-* `ph_props_camdistance` : Value, default:1  
+* `ph_props_camdistance_mult` : Value, default:1  
 The camera distance multiplier for props when disguised
+* `ph_props_camdistance_min` : Value, default:1  
+The camera minimum distance for props when disguised
+* `ph_props_camdistance_max` : Value, default:1  
+The camera maximum distance for props when disguised
 * `ph_props_silent_footsteps` : Boolean, default:0  
 Disable emit footsteps sounds emitted by props while moving
 * `ph_props_tpose` : Boolean, default:0  
